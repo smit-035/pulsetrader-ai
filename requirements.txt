@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+psycopg2
+pandas
+scikit-learn
+streamlit
+matplotlib
+seaborn
+apscheduler
+python-dotenv
+requests
