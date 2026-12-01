@@ -116,5 +116,5 @@ Monitoring ML systems using dashboards
 
 
 👤 Author
-Manas Joshi
-GitHub: https://github.com/ManasJ17
+Smit Makavana
+GitHub: https://github.com/smit-035
